@@ -1,0 +1,8 @@
+services:
+  cargo-lambda:
+    build:
+      context: .
+    volumes:
+      - ../app:/app
+    working_dir: /app
+    tty: true
